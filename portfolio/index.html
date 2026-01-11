@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <style>
+        
+        body{
+            height: 100vh;
+            width: 100%;
+            background:linear-gradient(to right,#a6beda,#1e3d80);
+            overflow:hidden
+        }
+        nav{
+            background-color: black;
+            color: rgb(102, 60, 219);
+            display: flex;
+            align-items: center;
+           
+            
+        }
+        #L2{
+            
+            display: inline;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-size:x-large;
+        }
+        ul{
+        list-style:none ;
+            display: flex;
+            margin-left: auto;
+        }
+        li{
+         margin-right: 20px;
+        }
+        li a{
+            text-decoration: none;
+            color:rgb(132, 132, 238);
+        }
+        li:hover a{
+            background-color: #445be2;
+            color: #000000;
+            text-decoration:underline;
+            cursor:pointer;
+        }
+        section{
+            width: 100%;
+            height: 80%;
+            margin-top: 100px;
+           background-color: black;
+            color: bisque;
+        /* justify-content:center; */
+            gap: 50px;
+    }
+        #h1{
+            text-shadow: 5px 5px 5px #000000;
+            font-size:60px;
+            margin-left:50px;
+            padding-top:150px;
+        }
+        p{
+            margin: 50px;
+            padding-bottom:60px;
+            width: 650px;
+            font-size: 40px;
+
+        }
+        .head{
+           padding-left:40%;
+            
+        }
+       /* div{
+        display: inline;
+        justify-content: ;
+        align-items: center;
+       }
+       div:hover{
+         transform:scale3d(1.5 1.5 1.5);
+       } */
+       #profileimg{
+         width: 400px;
+         height: 400px;
+         margin-top: -500px;
+         margin-right: 100px;
+         float: right;
+         background: linear-gradient(to top,#000000,#ffffff);
+         border-radius: 200px;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         
+        }
+        #profileimg img{
+            width:300px;
+            height: 300px;
+            object-fit:cover;
+            border-radius: 500px;
+        }
+        img:hover{
+            transform: scale3d(1.5,1.5,1.5);
+            
+        }
+        #p1{
+            width:95%;
+            height:100%;
+            margin:30px;
+            background-color:#6e90ee;
+            display:flex;
+            justify-content: space-around;
+            gap: 20px;
+            
+        }
+        .p1
+        {
+            width:500px;
+            height:400px;
+            margin: 10px;
+            background-color:#1f53e0;
+            color: #000000;
+            border-radius: 20px;
+            text-align:center ;
+            overflow:hidden;
+             
+        
+    }
+            .p1:hover
+            { 
+             cursor: pointer;
+                
+        overflow-y:scroll;
+            transform: scale3d(1.2,1.2,1.3)}
+        #para
+        {
+            font-size: 30px;
+            text-align: justify;
+           
+        }
+        #p2{
+            width:400px;
+            height:200px;
+            /* margin-right:auto; */
+            margin-top: 100px;
+            border-radius:50px;
+            /* margin-inline-start: -200px; */
+            background-color: #1145d3;
+            color: #000000;
+            text-align:center ;
+            display: flex;
+            justify-content: center;
+            
+             }
+        #p2:hover{
+            background-color: aliceblue;
+           cursor: pointer;
+           transform: scale3d(1.2,1.2,1.2)
+           
+        }
+        footer{
+            width:100%;
+            height:100px;
+            background-color: aliceblue;
+            margin-top:130px;
+            color: #000000;
+           
+    }
+    #f1{
+        width:500px;
+        margin:1px;
+        padding-bottom: 1px;
+        font-size: 30px;
+        padding-right:800px;
+    } 
+    #f2{
+        
+        width:500px;
+        margin-top:-90px;
+        font-size: 30px;
+        padding-left:700px;
+        color: #000000;
+        text-decoration: none;
+    }   
+    #p3{
+        width:100%;
+        height:100%;
+        background-color: #6e90ee;
+        display: flex;
+        justify-content:center;
+        flex-wrap: wrap;
+    }
+    .p3{  width:300px;
+            height:300px;
+            margin: 10px;
+            padding:20px;
+            margin-top:100px;
+            background-color:#144be0;
+            color: #000000;
+            border-radius: 20px;
+           }
+           .p3:hover{
+            background-color: aliceblue;
+           cursor: pointer;
+           transform: scale3d(1.2,1.2,1.2)
+           }
+
+        .CONTACT{
+            display: inline-block; 
+            justify-content: center;
+            align-items: center;
+           
+        }
+          #p4{
+        width:100%;
+        height:100%;
+        background-color: #6e90ee;
+        display: flex;
+        justify-content:space-around;
+        flex-wrap:wrap;
+    }
+    .p4{  width:400px;
+            height:200px;
+            margin: 10px;
+            padding:20px;
+            
+            background-color:#144be0;
+            color: #000000;
+            border-radius: 20px;
+            object-fit: cover;
+           }
+           .p4:hover{
+            background-color: aliceblue;
+           cursor: pointer;
+           transform: scale3d(1.2,1.2,1.2)
+           }
+           img{
+            width:400px;
+            height:200px
+           }
+
+    </style>
+</head>
+<body>
+    <nav>
+        <h1 id="home">LIBIKA</h1>
+        <ul>
+            <li ><a href="#home">HOME </a></li>
+            <li> <a href="#projects">PROJECTS</a></li>
+            <li><a href="#certificates">CERTIFICATES</a></li>
+            <li><a href="#skills">SKILLS</a></li>
+            <li><a href="#CONTACT ME">CONTACT ME</a></li>
+        </ul>
+         </nav>
+        <h1 id="h1">HI! I AM LIBIKA</h1>
+        <p>"An Electronics and Communication Engineering student passionate about technology, creativity, and continuous learning.”</p>
+         <div class="id">
+         <div id="profileimg">
+            <img src="profile.jpeg"alt="img">
+         </div>
+           
+         <section id="projects">
+            <h1 class="head"><u>PROJECTS</u></h1>
+            <div id="p1"><div class="p1">
+             <h1>PROJECT 1</h1>
+             <h2><u>WATER LEVEL MONITORING</u></h2>
+             <div id="para">
+                This project is designed to monitor the water level in a tank using sensors. It helps prevent water overflow and motor dry run by providing timely alerts. The system improves water management efficiency and reduces water wastage
+             </div>
+            </div>
+            <div class="p1">
+            <h1>PROJECT 2</h1>
+             <h2><u>BLUETOOTH CONTROL CAR</u></h2>
+             <div id="para">
+                A Bluetooth controlled car works by receiving commands from a mobile phone through Bluetooth. When a button is pressed in the mobile app, a signal is sent to the Bluetooth module. The microcontroller reads this signal and controls the motor driver. The motor driver then runs the motors in the required direction, allowing the car to move forward, backward, left, right, or stop
+            </div>
+            </div>
+            <div class="p1" >
+            <h1>PROJECT 3</h1>
+             <h2><u>PET EMOTION DETECTOR</u></h2>
+             <div id="para">A Pet Emotion Detector is a smart system that identifies a pet’s emotional state (like happy, stressed, angry, or calm) by analyzing inputs such as sound, movement, body temperature, or facial expressions. Sensors or a camera collect data, which is processed by a microcontroller or AI model to classify the emotion. The result can be shown on a display or sent to a mobile app, helping owners understand and care for their pets better</div>
+            </div></div></div>
+         </section>
+         <section id="certificates">
+        <h1 class="head"><u>CERTIFICATES</u></h1>
+        <div id="p4">
+            <div class="p4"><img src="./c_certificate.jpeg" alt="c certificates"></a></div>
+            <div class="p4"><img src="./mini.jpeg" alt="mini project"></div>
+            <div class="p4"><img src="./WhatsApp Image 2026-01-10 at 9.58.19 PM.jpeg" alt="certificates"></div>
+            <div class="p4"><img src="./WhatsApp Image 2026-01-10 at 9.58.20 PM.jpeg" alt="certificates"></div>
+           
+        </div>
+         </section>
+         <section id="skills">
+        <h1 class="head"><u>SKILLS</u></h1>
+        <div id="p3"><div class="p3">
+            <h1><u>TECHNICAL SKILL</u></h1>
+            <ul id="L2">
+            <li>Python Programming</li>
+            <li>C & Java (Basics)</li>
+            <li>UI/UX Design</li>
+            <li>FRONTEND(HTML,CSS,JS)</li>
+        </ul>
+        </div>
+        <div class="p3"><h1><u><strong>SOFT SKILLS</strong></u></h1>
+        <ul id="L2">
+            <li>Communication</li>
+            <li>Problem-Solving</li>
+            <li>Team Work</li>
+            <li>Leadership</li>
+        </ul>
+
+        </div></div>
+
+         </section>
+         <section class="CONTACT" id="CONTACT ME">
+        <center><h1><u>CONTACT ME</u></h1> 
+         <div id="p2"> <center>
+            <form action="https://docs.google.com/forms/d/e/1FAIpQLSdZHK8-iZkkZkzxDE6xYXY2C-yxBJUuUnGDEjD797klRNNgPA/formResponse" method="post" target="hidden_iframe">
+                <table>
+                <tr><td><label for=""><h1>NAME:</h1></label></td>
+                    <td><input type="text" name="entry.1419752616" id="name" placeholder="enter your name"></td>
+                </tr>
+                <tr>
+                    <td><label for=""><h1>MESSAGE:</h1></label></td>
+                    <td><textarea name="entry.854281616" id="msg" placeholder="type messge"> </textarea></td>
+                </tr>
+                
+                </table>
+                <input type="submit" style="background-color: #6e90ee;" placeholder="SEND">
+            </form></center>
+         </div>
+          <iframe id="hidden_iframe" name="hidden_iframe" style="display:none" src="" frameborder="0"></iframe>
+    <script>
+        let form=document.querySelector("form")
+        form.addEventListener("submit",()=>{
+            setTimeout (() => {
+                alert("your message was sent to libika😊 ")
+                document.getElementById("name").value =" ";
+                document.getElementById("msg").value =" ";
+                 },2000);
+        })
+          </script>
+          
+        <footer>
+        <div >
+            <p id="f1">📍 Location: <a>Madurai</a></p>
+            <p id="f1">📞 Phone no: <a href="8838054853">8838054853</a></p>
+        </div>
+        <div>
+            <p id="f2">📧 EMAIL: <a href="mailto:libika2005@gmail.com">libika2005@gmail.com</a></p>
+            <p id="f2">🔗 LinkedIn:<a href="https://www.linkedin.com/in/libika-mai-b76b132a1?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">linkedin.com/in/libika-mai</a></p>
+        </div>
+    </footer>
+         </section>
+             </body>
+</html>
